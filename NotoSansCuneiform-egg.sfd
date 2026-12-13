@@ -20,9 +20,9 @@ StyleMap: 0x0040
 FSType: 0
 OS2Version: 4
 OS2_WeightWidthSlopeOnly: 1
-OS2_UseTypoMetrics: 0
+OS2_UseTypoMetrics: 1
 CreationTime: 1491415650
-ModificationTime: 1733106585
+ModificationTime: 1797199576
 PfmFamily: 17
 TTFWeight: 400
 TTFWidth: 5
@@ -88,7 +88,7 @@ NameList: AGL For New Fonts
 DisplaySize: -36
 AntiAlias: 1
 FitToEm: 0
-WinInfo: 0 76 25
+WinInfo: 0 37 21
 BeginPrivate: 0
 EndPrivate
 BeginChars: 1255 1255
@@ -217908,7 +217908,7 @@ SplineSet
  489 449 489 449 466 424 c 5
 EndSplineSet
 Refer: 505 74226 N 1 0 0 1 0 0 2
-Validated: 524297
+Validated: 9
 LCarets2: 1 0
 Ligature2: "liga-1" u121F2 u12039
 EndChar
@@ -218345,6 +218345,7 @@ SplineSet
  417 401 417 401 378 442 c 0,317,318
  304 517 304 517 247 567 c 1,0,1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: u12478
@@ -218515,6 +218516,7 @@ SplineSet
  494 348 494 348 495 348 c 0,303,304
  500 347 500 347 505 347 c 0,281,282
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: NameMe.1248
@@ -218702,6 +218704,7 @@ SplineSet
  416 356 416 356 418 356 c 0,333,334
  423 355 423 355 428 355 c 0,309,310
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: u1247A
@@ -218886,6 +218889,7 @@ SplineSet
  521 345 521 345 550 342 c 0,326,327
  558 341 558 341 566 340 c 0,314,315
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: NameMe.1250
@@ -219052,6 +219056,7 @@ SplineSet
  637 339 637 339 637 339 c 2,293,294
  648 338 648 338 659 337 c 0,275,276
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: NameMe.1251
@@ -219252,6 +219257,7 @@ SplineSet
  1143 411 1143 411 1193 326 c 1,356,357
  1223 326 1223 326 1255 326 c 1,350,351
 EndSplineSet
+Validated: 5
 EndChar
 
 StartChar: NameMe.1252
@@ -219454,6 +219460,7 @@ SplineSet
  722 415 722 415 768 336 c 1,360,361
  775 335 775 335 783 335 c 0,348,349
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: NameMe.1253
@@ -219673,6 +219680,7 @@ SplineSet
  721 416 721 416 768 336 c 1,388,389
  793 335 793 335 822 334 c 0,380,381
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: NameMe.1254
@@ -219882,6 +219890,7 @@ SplineSet
  1142 411 1142 411 1192 328 c 1,372,373
  1222 327 1222 327 1254 327 c 1,366,367
 EndSplineSet
+Validated: 1
 EndChar
 EndChars
 EndSplineFont
